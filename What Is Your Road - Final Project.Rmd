@@ -1,6 +1,6 @@
 ---
 title: "What Is Your Road - Final Project"
-author: "Drew Tomashek, Connor Bangs, Jadyn Irish"
+author: "Drew Tomashek"
 date: "`r Sys.Date()`"
 output:
   word_document: default
